@@ -1,0 +1,17 @@
+---
+- name: for the git
+  hosts: all
+  tasks:
+    - name: git instaltion 
+      apt:
+        name: git
+        state: present
+    - name: For gettin the git repos
+      git:
+        repo: "https://github.com/VarshithChand/ansible.git"
+        dest: /home/ubuntu/var
+    - name: unistallation of git 
+      apt:
+        name: git
+        state: absent
+...

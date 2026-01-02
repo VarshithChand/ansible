@@ -4,5 +4,6 @@
   become: yes
   tasks:
     - name: Remove user account
-      command: userdel -r madhu
+      command: userdel -r varshu
+
 ...

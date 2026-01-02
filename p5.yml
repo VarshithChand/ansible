@@ -1,0 +1,21 @@
+---
+- name: this for files
+  hosts: all
+  become: yes
+  tasks:
+    - name: creation of user
+      user:
+        name: varshu
+        password: 1223
+        uid: 9898
+        home: /home/ubuntu/vc
+        shell: /bin/bash
+
+    - name: this is for creation
+      file:
+        name: /home/ubuntu/p1.yml
+        state: absent
+        owner: varshu
+        group: root
+        mode: 777
+...
