@@ -1,0 +1,8 @@
+---
+- name: Remove a Linux user using shell command
+  hosts: all
+  become: yes
+  tasks:
+    - name: Remove user account
+      command: userdel -r madhu
+...

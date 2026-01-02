@@ -1,0 +1,13 @@
+---
+- name: this is sample
+  hosts: all
+  tasks:
+    - name: to create an user 
+      user:
+        name: madhu
+        password: 1234
+        uid: 9999
+        home: /tmp/madhu
+        comment: "heroooo"
+        shell: /bin/bash
+...

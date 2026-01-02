@@ -1,0 +1,15 @@
+- name: this new play book
+  hosts: all
+  tasks:
+    - name: this is for file try to do it as fast ass possible
+      apt:
+        name: git
+        state: present
+        update_cache: yes
+    - name: for docker.io
+      apt:
+        name: docker.io
+        state: present
+        update_cache: yes
+...
+
